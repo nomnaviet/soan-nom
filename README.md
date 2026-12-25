@@ -6,6 +6,8 @@ Type a word in Telex (`vieejt`), and pick its Nôm character from the list: Spac
 
 It learns: two picks put a character first, and a phrase you picked part by part is offered whole the next time. Your picks stay on your computer.
 
+This repository holds the downloads only. The same input method is also in the [Nôm Na Việt app](https://nomnaviet.com) for iPhone and Android, and in the [Soạn Nôm IME](https://chromewebstore.google.com/detail/kmlmnpafcnomgnbpobldglokdhepembe) Chrome extension.
+
 ## Keys
 
 | Key | What it does |
@@ -19,8 +21,6 @@ It learns: two picks put a character first, and a phrase you picked part by part
 | Tap right Shift | Quốc ngữ in Telex, and again to go back to Nôm |
 | Ctrl + `.` | Full-width punctuation 。，「」 on or off |
 | Ctrl + Delete (macOS: Shift + Delete) | Forget the highlighted pick |
-
-This repository holds the downloads only. The same input method is also in the [Nôm Na Việt app](https://nomnaviet.com) for iPhone and Android, and in the [Soạn Nôm IME](https://chromewebstore.google.com/detail/kmlmnpafcnomgnbpobldglokdhepembe) Chrome extension.
 
 ## Soạn Nôm or rime-nom-viet?
 
