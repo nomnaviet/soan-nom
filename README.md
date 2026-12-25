@@ -4,7 +4,23 @@ Type Chữ Nôm (𡨸喃) from Telex in any app, on macOS, Windows and Linux. Ma
 
 Type a word in Telex (`vieejt`), and pick its Nôm character from the list: Space takes the first, 1–9 pick by number, the arrows move and turn pages, Esc puts the list away. After a word, it suggests the characters that often come next, picked the same way. Syllables, toneless typing and compounds all work, on the Nôm Na Việt dictionary.
 
+It learns: two picks put a character first, and a phrase you picked part by part is offered whole the next time. Your picks stay on your computer.
+
 This repository holds the downloads only. The same input method is also in the [Nôm Na Việt app](https://nomnaviet.com) for iPhone and Android, and in the [Soạn Nôm IME](https://chromewebstore.google.com/detail/kmlmnpafcnomgnbpobldglokdhepembe) Chrome extension.
+
+## Keys
+
+| Key | What it does |
+|---|---|
+| Space | Take the highlighted candidate; a whole phrase typed at once (`tooiddi`) is offered whole |
+| 1–9, arrows | Pick by number; move and turn pages |
+| Enter | Keep what you typed as quốc ngữ |
+| Esc | Put the list away |
+| `[` or `]` | Take only the first or the last character of a compound |
+| Tap left Shift | Latin, and again to go back to Nôm |
+| Tap right Shift | Quốc ngữ in Telex, and again to go back to Nôm |
+| Ctrl + `.` | Full-width punctuation 。，「」 on or off |
+| Ctrl + Delete (macOS: Shift + Delete) | Forget the highlighted pick |
 
 ## Soạn Nôm or rime-nom-viet?
 
